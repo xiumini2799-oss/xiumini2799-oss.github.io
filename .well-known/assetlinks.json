@@ -1,11 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.xiumini2799_oss.twa",
       "sha256_cert_fingerprints": [
-        "FB:91:A2:F4:85:D4:3E:A9:80:ED:FA:BD:28:6D:36:3D:B1:BF:FA:9A:C6:3C:3D:B2:5A:B7:C2:3B:87:45:39:8C"
+        "FB:91:A2:F4:85:D4:3E:A9:80:ED:FA:BD:28:6D:36:3D:B1:BF:FA:9A:C6:3C:3D:B2:5A:B7:C2:3B:87:45:39:8C",
+        "D1:73:79:56:6E:6D:EC:34:02:38:33:D4:6A:73:54:65:AD:4B:D7:5F:93:63:98:9C:62:9A:F5:21:86:6A:0F:FC",
+        "52:3E:DF:BB:5A:A6:17:DE:0E:1B:C0:A0:29:F6:FF:3F:C0:5F:0C:DC:66:53:96:AC:5C:69:36:23:B1:E7:7F:7E",
+        "CF:BE:FB:51:83:EA:2B:C1:78:7A:D1:87:96:86:C4:22:0E:C8:D1:95:AD:BF:74:35:69:39:65:91:F5:EE:25:62"
       ]
     }
   }
